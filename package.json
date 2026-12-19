@@ -21,11 +21,45 @@
   "build": {
     "appId": "com.example.kolom",
     "productName": "Kolom",
-    "win": { "target": "nsis" },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "artifactName": "Kolom-Setup.exe"
+    },
     "fileAssociations": [
-      { "ext": ["txt", "md", "log", "json", "js", "ts", "html", "css", "xml", "csv", "ini", "cfg", "yml", "yaml", "py", "bat", "ps1", "sql", "sh"],
-        "name": "Text document", "role": "Editor" }
+      {
+        "ext": [
+          "txt",
+          "md",
+          "log",
+          "json",
+          "js",
+          "ts",
+          "html",
+          "css",
+          "xml",
+          "csv",
+          "ini",
+          "cfg",
+          "yml",
+          "yaml",
+          "py",
+          "bat",
+          "ps1",
+          "sql",
+          "sh"
+        ],
+        "name": "Text document",
+        "role": "Editor"
+      }
     ],
-    "publish": [{ "provider": "github", "owner": "YOUR_GITHUB_USERNAME", "repo": "YOUR_REPO_NAME" }]
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "YOUR_GITHUB_USERNAME",
+        "repo": "YOUR_REPO_NAME"
+      }
+    ]
   }
 }
