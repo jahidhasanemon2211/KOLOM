@@ -1,0 +1,31 @@
+{
+  "name": "kolom",
+  "version": "0.2.0",
+  "description": "Kolom text editor",
+  "author": "Md Jahid Hasan Emon",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "release": "electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "6.3.9",
+    "iconv-lite": "0.6.3",
+    "monaco-editor": "0.52.2"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.example.kolom",
+    "productName": "Kolom",
+    "win": { "target": "nsis" },
+    "fileAssociations": [
+      { "ext": ["txt", "md", "log", "json", "js", "ts", "html", "css", "xml", "csv", "ini", "cfg", "yml", "yaml", "py", "bat", "ps1", "sql", "sh"],
+        "name": "Text document", "role": "Editor" }
+    ],
+    "publish": [{ "provider": "github", "owner": "YOUR_GITHUB_USERNAME", "repo": "YOUR_REPO_NAME" }]
+  }
+}
